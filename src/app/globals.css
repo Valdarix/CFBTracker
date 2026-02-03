@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+:root {
+  color-scheme: light;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900;
+  }
+}

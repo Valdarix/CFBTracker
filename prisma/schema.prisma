@@ -1,0 +1,412 @@
+// Prisma schema for CFB Dynasty Tracker
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Dynasty {
+  id          String   @id @default(cuid())
+  name        String
+  gameVersion String?
+  startYear   Int?
+  notes       String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  seasons               Season[]
+  schools               School[]
+  conferences           Conference[]
+  memberships           ConferenceMembership[]
+  teamSeasons            TeamSeason[]
+  players               Player[]
+  playerSeasons          PlayerSeason[]
+  recruits              Recruit[]
+  games                 Game[]
+  awards                Award[]
+
+  @@index([name])
+}
+
+model Season {
+  id        String   @id @default(cuid())
+  dynastyId String
+  year      Int
+  notes     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  dynasty      Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  memberships ConferenceMembership[]
+  teamSeasons TeamSeason[]
+  playerSeasons PlayerSeason[]
+  recruits    Recruit[]
+  games       Game[]
+  awards      Award[]
+
+  @@unique([dynastyId, year])
+  @@index([dynastyId])
+}
+
+model Conference {
+  id           String   @id @default(cuid())
+  dynastyId    String
+  name         String
+  abbreviation String?
+  subdivision  String?
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  dynasty     Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  memberships ConferenceMembership[]
+  teamSeasons TeamSeason[]
+
+  @@unique([dynastyId, name])
+  @@index([dynastyId])
+}
+
+model School {
+  id             String   @id @default(cuid())
+  dynastyId      String
+  name           String
+  abbreviation   String?
+  mascot         String?
+  city           String?
+  state          String?
+  primaryColor   String?
+  secondaryColor String?
+  isActive       Boolean  @default(true)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  dynasty        Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  memberships   ConferenceMembership[]
+  teamSeasons   TeamSeason[]
+  playerSeasons PlayerSeason[]
+  recruits      Recruit[]
+  games         Game[]          @relation("GameSchool")
+  opponentGames Game[]          @relation("GameOpponent")
+  awards        Award[]
+
+  @@unique([dynastyId, name])
+  @@index([dynastyId])
+}
+
+model ConferenceMembership {
+  id           String   @id @default(cuid())
+  dynastyId    String
+  seasonId     String
+  schoolId     String
+  conferenceId String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  dynasty    Dynasty    @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  season     Season     @relation(fields: [seasonId], references: [id], onDelete: Cascade)
+  school     School     @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  conference Conference @relation(fields: [conferenceId], references: [id], onDelete: Cascade)
+
+  @@unique([dynastyId, seasonId, schoolId])
+  @@index([dynastyId, seasonId])
+}
+
+model TeamSeason {
+  id        String   @id @default(cuid())
+  dynastyId String
+  seasonId  String
+  schoolId  String
+  role      String?
+  conferenceId String?
+
+  wins       Int?
+  losses     Int?
+  confWins   Int?
+  confLosses Int?
+  bowlWins   Int?
+  bowlLosses Int?
+  rivalryRecord String?
+  confChamp  Boolean @default(false)
+  natChamp   Boolean @default(false)
+
+  firstDowns          Int?
+  thirdDownConvPct    Float?
+  fourthDownConvPct   Float?
+  penaltyYardage      Int?
+  redzoneTdPct        Float?
+  defRedzoneTdPct     Float?
+  offensivePpg        Float?
+  teamPtsAllowedPerGame Float?
+  avgPointDifferential  Float?
+
+  passingLeaderName  String?
+  passingLeaderYards Int?
+  teamPassYpg        Float?
+  rushingLeaderName  String?
+  rushingLeaderYards Int?
+  teamRushYpg        Float?
+  receivingLeaderName  String?
+  receivingLeaderYards Int?
+  tackleLeaderName   String?
+  tackleLeaderTackles Int?
+  sackLeaderName     String?
+  sackLeaderSacks    Float?
+  teamSacksPerGame   Float?
+  intLeaderName      String?
+  intLeaderInts      Int?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  dynasty    Dynasty  @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  season     Season   @relation(fields: [seasonId], references: [id], onDelete: Cascade)
+  school     School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  conference Conference? @relation(fields: [conferenceId], references: [id])
+
+  @@unique([dynastyId, seasonId, schoolId])
+  @@index([dynastyId, seasonId])
+}
+
+model Player {
+  id            String   @id @default(cuid())
+  dynastyId     String
+  name          String
+  position      String?
+  archetype     String?
+  heightFeet    Int?
+  heightInches  Int?
+  heightTotalInches Int?
+  weight        Int?
+  hometown      String?
+  homeState     String?
+  stars         Int?
+  devTrait      String?
+  gemBust       String?
+  positionRank  Int?
+  nationalRank  Int?
+  currentSchoolId String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  dynasty Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  currentSchool School? @relation(fields: [currentSchoolId], references: [id])
+  seasons PlayerSeason[]
+
+  @@index([dynastyId])
+  @@index([name])
+}
+
+model PlayerSeason {
+  id        String   @id @default(cuid())
+  dynastyId String
+  seasonId  String
+  playerId  String
+  schoolId  String
+
+  classYear     String?
+  position      String?
+  overallStart  Int?
+  overallEnd    Int?
+  gamesPlayed   Int?
+  gamesStarted  Int?
+  snapsPlayed   Int?
+  downsPlayed   Int?
+  pwar          Float?
+
+  passerRating        Float?
+  completions         Int?
+  passAttempts        Int?
+  passingYards        Int?
+  passingTds          Int?
+  interceptions       Int?
+  tdIntRatio          Float?
+  passingYardsPerGame Float?
+  completionPct       Float?
+  passingYardsPerAttempt Float?
+  longestPass         Int?
+  sacksTaken          Int?
+
+  rushAttempts       Int?
+  rushingYards       Int?
+  yardsPerCarry      Float?
+  rushingTds         Int?
+  rushingYardsPerGame Float?
+  fumbles            Int?
+  brokenTackles      Int?
+  yardsAfterContact  Int?
+  yacPerRush         Float?
+  rushingLong        Int?
+  rushes20Plus       Int?
+
+  receptions         Int?
+  receivingYards     Int?
+  yardsPerCatch      Float?
+  receivingYardsPerGame Float?
+  receivingTds       Int?
+  receivingYac       Int?
+  yacPerCatch        Float?
+  receivingLong      Int?
+  drops              Int?
+  sacksAllowed       Int?
+
+  tackles            Int?
+  soloTackles        Int?
+  assistedTackles    Int?
+  tacklesForLoss     Int?
+  sacks              Float?
+  interceptionsMade  Int?
+  interceptionReturnYards Int?
+  returnPerInterception Float?
+  passesDefensed     Int?
+  forcedFumbles      Int?
+  fumbleRecoveries   Int?
+  fumbleRecoveryYards Int?
+  blocks             Int?
+  safeties           Int?
+  defensiveTds       Int?
+
+  fgMade             Int?
+  fgAttempted        Int?
+  fgPercentage       Float?
+  fgLong             Int?
+  fgBlocked          Int?
+  xpMade             Int?
+  xpAttempted        Int?
+  xpPercentage       Float?
+  fgMade17_29        Int?
+  fgAttempted17_29   Int?
+  fgPct17_29         Float?
+  fgMade30_39        Int?
+  fgAttempted30_39   Int?
+  fgPct30_39         Float?
+  fgMade40_49        Int?
+  fgAttempted40_49   Int?
+  fgPct40_49         Float?
+  fgMade50Plus       Int?
+  fgAttempted50Plus  Int?
+  fgPct50Plus        Float?
+
+  kickoffs           Int?
+  kickoffTouchbacks  Int?
+
+  punts              Int?
+  puntYards          Int?
+  yardsPerPunt       Float?
+  netPuntYards       Int?
+  netYardsPerPunt    Float?
+  puntsBlocked       Int?
+  puntsInside20      Int?
+  puntTouchbacks     Int?
+  puntLong           Int?
+
+  kickReturns        Int?
+  kickReturnYards    Int?
+  kickReturnAverage  Float?
+  kickReturnTds      Int?
+  kickReturnLong     Int?
+  puntReturns        Int?
+  puntReturnYards    Int?
+  puntReturnAverage  Float?
+  puntReturnTds      Int?
+  puntReturnLong     Int?
+  deadZone           Int?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  dynasty Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  season  Season  @relation(fields: [seasonId], references: [id], onDelete: Cascade)
+  player  Player  @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  school  School  @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+
+  @@unique([dynastyId, seasonId, playerId])
+  @@index([dynastyId, seasonId])
+}
+
+model Recruit {
+  id        String   @id @default(cuid())
+  dynastyId String
+  seasonId  String
+  schoolId  String
+
+  playerName  String
+  classYear   String?
+  position    String?
+  tendency    String?
+  positionRank Int?
+  nationalRank Int?
+  stars       Int?
+  hometown    String?
+  homeState   String?
+  heightFeet  Int?
+  heightInches Int?
+  heightTotalInches Int?
+  weight      Int?
+  devTrait    String?
+  overall     Int?
+  gemBust     String?
+  notes       String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  dynasty Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  season  Season  @relation(fields: [seasonId], references: [id], onDelete: Cascade)
+  school  School  @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+
+  @@index([dynastyId, seasonId])
+}
+
+model Game {
+  id        String   @id @default(cuid())
+  dynastyId String
+  seasonId  String
+  schoolId  String
+  opponentSchoolId String?
+
+  week      Int?
+  phase     String?
+  location  String?
+  result    String?
+  teamScore Int?
+  opponentScore Int?
+  opponentRank Int?
+  isRivalry Boolean @default(false)
+  opponentName String?
+  notes     String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  dynasty  Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  season   Season  @relation(fields: [seasonId], references: [id], onDelete: Cascade)
+  school   School  @relation("GameSchool", fields: [schoolId], references: [id], onDelete: Cascade)
+  opponent School? @relation("GameOpponent", fields: [opponentSchoolId], references: [id])
+
+  @@index([dynastyId, seasonId])
+}
+
+model Award {
+  id        String   @id @default(cuid())
+  dynastyId String
+  seasonId  String
+  awardType String
+  winnerPlayerId String?
+  winnerSchoolId String?
+  winnerText String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  dynasty Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
+  season  Season  @relation(fields: [seasonId], references: [id], onDelete: Cascade)
+  winnerPlayer Player? @relation(fields: [winnerPlayerId], references: [id])
+  winnerSchool School? @relation(fields: [winnerSchoolId], references: [id])
+
+  @@index([dynastyId, seasonId])
+  @@index([awardType])
+}
