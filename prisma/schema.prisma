@@ -91,7 +91,8 @@ model School {
   recruits      Recruit[]
   games         Game[]          @relation("GameSchool")
   opponentGames Game[]          @relation("GameOpponent")
-  awards        Award[]
+  awards        Award[]        @relation("AwardWinnerSchool")
+  currentPlayers Player[]      @relation("PlayerCurrentSchool")
 
   @@unique([dynastyId, name])
   @@index([dynastyId])
@@ -193,8 +194,9 @@ model Player {
   updatedAt     DateTime @updatedAt
 
   dynasty Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
-  currentSchool School? @relation(fields: [currentSchoolId], references: [id])
+  currentSchool School? @relation("PlayerCurrentSchool", fields: [currentSchoolId], references: [id])
   seasons PlayerSeason[]
+  awardsWon Award[] @relation("AwardWinnerPlayer")
 
   @@index([dynastyId])
   @@index([name])
@@ -404,8 +406,8 @@ model Award {
 
   dynasty Dynasty @relation(fields: [dynastyId], references: [id], onDelete: Cascade)
   season  Season  @relation(fields: [seasonId], references: [id], onDelete: Cascade)
-  winnerPlayer Player? @relation(fields: [winnerPlayerId], references: [id])
-  winnerSchool School? @relation(fields: [winnerSchoolId], references: [id])
+  winnerPlayer Player? @relation("AwardWinnerPlayer", fields: [winnerPlayerId], references: [id])
+  winnerSchool School? @relation("AwardWinnerSchool", fields: [winnerSchoolId], references: [id])
 
   @@index([dynastyId, seasonId])
   @@index([awardType])
