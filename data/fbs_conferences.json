@@ -1,0 +1,13 @@
+[
+  { "name": "Atlantic Coast Conference", "abbreviation": "ACC" },
+  { "name": "Big 12 Conference", "abbreviation": "Big 12" },
+  { "name": "Big Ten Conference", "abbreviation": "Big Ten" },
+  { "name": "Southeastern Conference", "abbreviation": "SEC" },
+  { "name": "Pac-12 Conference", "abbreviation": "Pac-12" },
+  { "name": "American Athletic Conference", "abbreviation": "AAC" },
+  { "name": "Conference USA", "abbreviation": "C-USA" },
+  { "name": "Mid-American Conference", "abbreviation": "MAC" },
+  { "name": "Mountain West Conference", "abbreviation": "MWC" },
+  { "name": "Sun Belt Conference", "abbreviation": "Sun Belt" },
+  { "name": "FBS Independents", "abbreviation": "Independents" }
+]

@@ -1,0 +1,1362 @@
+[
+  {
+    "name": "Air Force",
+    "abbreviation": "AF",
+    "mascot": "Falcons",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "primaryColor": "#004a7b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Akron",
+    "abbreviation": "AKR",
+    "mascot": "Zips",
+    "city": "Akron",
+    "state": "OH",
+    "primaryColor": "#00285e",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Alabama",
+    "abbreviation": "ALA",
+    "mascot": "Crimson Tide",
+    "city": "Tuscaloosa",
+    "state": "AL",
+    "primaryColor": "#9e1632",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "App State",
+    "abbreviation": "APP",
+    "mascot": "Mountaineers",
+    "city": "Boone",
+    "state": "NC",
+    "primaryColor": "#ffcc00",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Arizona",
+    "abbreviation": "ARIZ",
+    "mascot": "Wildcats",
+    "city": "Tucson",
+    "state": "AZ",
+    "primaryColor": "#0c234b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Arizona State",
+    "abbreviation": "ASU",
+    "mascot": "Sun Devils",
+    "city": "Tempe",
+    "state": "AZ",
+    "primaryColor": "#8e0c3a",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Arkansas",
+    "abbreviation": "ARK",
+    "mascot": "Razorbacks",
+    "city": "Fayetteville",
+    "state": "AR",
+    "primaryColor": "#a41f35",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Arkansas State",
+    "abbreviation": "ARST",
+    "mascot": "Red Wolves",
+    "city": "Jonesboro",
+    "state": "AR",
+    "primaryColor": "#e81018",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Army",
+    "abbreviation": "ARMY",
+    "mascot": "Black Knights",
+    "city": "West Point",
+    "state": "NY",
+    "primaryColor": "#ce9c00",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Auburn",
+    "abbreviation": "AUB",
+    "mascot": "Tigers",
+    "city": "Auburn",
+    "state": "AL",
+    "primaryColor": "#002b5c",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Ball State",
+    "abbreviation": "BALL",
+    "mascot": "Cardinals",
+    "city": "Muncie",
+    "state": "IN",
+    "primaryColor": "#DA0000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Baylor",
+    "abbreviation": "BAY",
+    "mascot": "Bears",
+    "city": "Waco",
+    "state": "TX",
+    "primaryColor": "#154734",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Boise State",
+    "abbreviation": "BOIS",
+    "mascot": "Broncos",
+    "city": "Boise",
+    "state": "ID",
+    "primaryColor": "#0033a0",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Boston College",
+    "abbreviation": "BC",
+    "mascot": "Eagles",
+    "city": "Chestnut Hill",
+    "state": "MA",
+    "primaryColor": "#8c2232",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Bowling Green",
+    "abbreviation": "BGSU",
+    "mascot": "Falcons",
+    "city": "Bowling Green",
+    "state": "OH",
+    "primaryColor": "#2b1000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Buffalo",
+    "abbreviation": "BUF",
+    "mascot": "Bulls",
+    "city": "Amherst",
+    "state": "NY",
+    "primaryColor": "#041A9B",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "BYU",
+    "abbreviation": "BYU",
+    "mascot": "Cougars",
+    "city": "Provo",
+    "state": "UT",
+    "primaryColor": "#003da5",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "California",
+    "abbreviation": "CAL",
+    "mascot": "Golden Bears",
+    "city": "Berkeley",
+    "state": "CA",
+    "primaryColor": "#031522",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Central Michigan",
+    "abbreviation": "CMU",
+    "mascot": "Chippewas",
+    "city": "Mount Pleasant",
+    "state": "MI",
+    "primaryColor": "#6a0032",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Charlotte",
+    "abbreviation": "CLT",
+    "mascot": "49ers",
+    "city": "Charlotte",
+    "state": "NC",
+    "primaryColor": "#046A38",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Cincinnati",
+    "abbreviation": "CIN",
+    "mascot": "Bearcats",
+    "city": "Cincinnati",
+    "state": "OH",
+    "primaryColor": "#E00122",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Clemson",
+    "abbreviation": "CLEM",
+    "mascot": "Tigers",
+    "city": "Clemson",
+    "state": "SC",
+    "primaryColor": "#f56600",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Coastal Carolina",
+    "abbreviation": "CCU",
+    "mascot": "Chanticleers",
+    "city": "Conway",
+    "state": "SC",
+    "primaryColor": "#007073",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Colorado",
+    "abbreviation": "COLO",
+    "mascot": "Buffaloes",
+    "city": "Boulder",
+    "state": "CO",
+    "primaryColor": "#CFB87C",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Colorado State",
+    "abbreviation": "CSU",
+    "mascot": "Rams",
+    "city": "Fort Collins",
+    "state": "CO",
+    "primaryColor": "#1e4d2b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Delaware",
+    "abbreviation": "DEL",
+    "mascot": "Blue Hens",
+    "city": "Newark",
+    "state": "DE",
+    "primaryColor": "#033594",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Duke",
+    "abbreviation": "DUKE",
+    "mascot": "Blue Devils",
+    "city": "Durham",
+    "state": "NC",
+    "primaryColor": "#013088",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "East Carolina",
+    "abbreviation": "ECU",
+    "mascot": "Pirates",
+    "city": "Greenville",
+    "state": "NC",
+    "primaryColor": "#4b1869",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Eastern Michigan",
+    "abbreviation": "EMU",
+    "mascot": "Eagles",
+    "city": "Ypsilanti",
+    "state": "MI",
+    "primaryColor": "#00331b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Florida",
+    "abbreviation": "FLA",
+    "mascot": "Gators",
+    "city": "Gainesville",
+    "state": "FL",
+    "primaryColor": "#0021a5",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Florida Atlantic",
+    "abbreviation": "FAU",
+    "mascot": "Owls",
+    "city": "Boca Raton",
+    "state": "FL",
+    "primaryColor": "#00447c",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Florida International",
+    "abbreviation": "FIU",
+    "mascot": "Panthers",
+    "city": "Miami",
+    "state": "FL",
+    "primaryColor": "#001538",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Florida State",
+    "abbreviation": "FSU",
+    "mascot": "Seminoles",
+    "city": "Tallahassee",
+    "state": "FL",
+    "primaryColor": "#782f40",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Fresno State",
+    "abbreviation": "FRES",
+    "mascot": "Bulldogs",
+    "city": "Fresno",
+    "state": "CA",
+    "primaryColor": "#db0032",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Georgia",
+    "abbreviation": "UGA",
+    "mascot": "Bulldogs",
+    "city": "Athens",
+    "state": "GA",
+    "primaryColor": "#ba0c2f",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Georgia Southern",
+    "abbreviation": "GASO",
+    "mascot": "Eagles",
+    "city": "Statesboro",
+    "state": "GA",
+    "primaryColor": "#003775",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Georgia State",
+    "abbreviation": "GAST",
+    "mascot": "Panthers",
+    "city": "Atlanta",
+    "state": "GA",
+    "primaryColor": "#1e539a",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Georgia Tech",
+    "abbreviation": "GT",
+    "mascot": "Yellow Jackets",
+    "city": "Atlanta",
+    "state": "GA",
+    "primaryColor": "#003057",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Hawai'i",
+    "abbreviation": "HAW",
+    "mascot": "Rainbow Warriors",
+    "city": "Honolulu",
+    "state": "HI",
+    "primaryColor": "#003420",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Houston",
+    "abbreviation": "HOU",
+    "mascot": "Cougars",
+    "city": "Houston",
+    "state": "TX",
+    "primaryColor": "#c92a39",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Illinois",
+    "abbreviation": "ILL",
+    "mascot": "Fighting Illini",
+    "city": "Champaign",
+    "state": "IL",
+    "primaryColor": "#ff5f05",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Indiana",
+    "abbreviation": "IU",
+    "mascot": "Hoosiers",
+    "city": "Bloomington",
+    "state": "IN",
+    "primaryColor": "#990000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Iowa",
+    "abbreviation": "IOWA",
+    "mascot": "Hawkeyes",
+    "city": "Iowa City",
+    "state": "IA",
+    "primaryColor": "#000000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Iowa State",
+    "abbreviation": "ISU",
+    "mascot": "Cyclones",
+    "city": "Ames",
+    "state": "IA",
+    "primaryColor": "#822433",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Jacksonville State",
+    "abbreviation": "JXST",
+    "mascot": "Gamecocks",
+    "city": "Jacksonville",
+    "state": "AL",
+    "primaryColor": "#b50500",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "James Madison",
+    "abbreviation": "JMU",
+    "mascot": "Dukes",
+    "city": "Harrisonburg",
+    "state": "VA",
+    "primaryColor": "#450084",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Kansas",
+    "abbreviation": "KU",
+    "mascot": "Jayhawks",
+    "city": "Lawrence",
+    "state": "KS",
+    "primaryColor": "#0051ba",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Kansas State",
+    "abbreviation": "KSU",
+    "mascot": "Wildcats",
+    "city": "Manhattan",
+    "state": "KS",
+    "primaryColor": "#3c0969",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Kennesaw State",
+    "abbreviation": "KENN",
+    "mascot": "Owls",
+    "city": "Kennesaw",
+    "state": "GA",
+    "primaryColor": "#fdbb30",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Kent State",
+    "abbreviation": "KENT",
+    "mascot": "Golden Flashes",
+    "city": "Kent",
+    "state": "OH",
+    "primaryColor": "#003976",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Kentucky",
+    "abbreviation": "UK",
+    "mascot": "Wildcats",
+    "city": "Lexington",
+    "state": "KY",
+    "primaryColor": "#0033a0",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Liberty",
+    "abbreviation": "LIB",
+    "mascot": "Flames",
+    "city": "Lynchburg",
+    "state": "VA",
+    "primaryColor": "#071740",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Louisiana",
+    "abbreviation": "UL",
+    "mascot": "Ragin' Cajuns",
+    "city": "Lafayette",
+    "state": "LA",
+    "primaryColor": "#ce181e",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Louisiana Tech",
+    "abbreviation": "LT",
+    "mascot": "Bulldogs",
+    "city": "Ruston",
+    "state": "LA",
+    "primaryColor": "#002d65",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Louisville",
+    "abbreviation": "LOU",
+    "mascot": "Cardinals",
+    "city": "Louisville",
+    "state": "KY",
+    "primaryColor": "#c9001f",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "LSU",
+    "abbreviation": "LSU",
+    "mascot": "Tigers",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "primaryColor": "#461d7c",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Marshall",
+    "abbreviation": "MRSH",
+    "mascot": "Thundering Herd",
+    "city": "Huntington",
+    "state": "WV",
+    "primaryColor": "#00ae42",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Maryland",
+    "abbreviation": "MD",
+    "mascot": "Terrapins",
+    "city": "College Park",
+    "state": "MD",
+    "primaryColor": "#D5002B",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Massachusetts",
+    "abbreviation": "MASS",
+    "mascot": "Minutemen",
+    "city": "Hadley",
+    "state": "MA",
+    "primaryColor": "#971B2F",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Memphis",
+    "abbreviation": "MEM",
+    "mascot": "Tigers",
+    "city": "Memphis",
+    "state": "TN",
+    "primaryColor": "#004991",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Miami",
+    "abbreviation": "MIA",
+    "mascot": "Hurricanes",
+    "city": "Miami Gardens",
+    "state": "FL",
+    "primaryColor": "#005030",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Miami (OH)",
+    "abbreviation": "M-OH",
+    "mascot": "RedHawks",
+    "city": "Oxford",
+    "state": "OH",
+    "primaryColor": "#a4000c",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Michigan",
+    "abbreviation": "MICH",
+    "mascot": "Wolverines",
+    "city": "Ann Arbor",
+    "state": "MI",
+    "primaryColor": "#00274c",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Michigan State",
+    "abbreviation": "MSU",
+    "mascot": "Spartans",
+    "city": "East Lansing",
+    "state": "MI",
+    "primaryColor": "#18453b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Middle Tennessee",
+    "abbreviation": "MTSU",
+    "mascot": "Blue Raiders",
+    "city": "Murfreesboro",
+    "state": "TN",
+    "primaryColor": "#006db6",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Minnesota",
+    "abbreviation": "MINN",
+    "mascot": "Golden Gophers",
+    "city": "Minneapolis",
+    "state": "MN",
+    "primaryColor": "#5e0a2f",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Mississippi State",
+    "abbreviation": "MSST",
+    "mascot": "Bulldogs",
+    "city": "Starkville",
+    "state": "MS",
+    "primaryColor": "#5d1725",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Missouri",
+    "abbreviation": "MIZ",
+    "mascot": "Tigers",
+    "city": "Columbia",
+    "state": "MO",
+    "primaryColor": "#f1b82d",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Missouri State",
+    "abbreviation": "MOST",
+    "mascot": "Bears",
+    "city": "Springfield",
+    "state": "MO",
+    "primaryColor": "#5F0000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Navy",
+    "abbreviation": "NAVY",
+    "mascot": "Midshipmen",
+    "city": "Annapolis",
+    "state": "MD",
+    "primaryColor": "#00225b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "NC State",
+    "abbreviation": "NCSU",
+    "mascot": "Wolfpack",
+    "city": "Raleigh",
+    "state": "NC",
+    "primaryColor": "#cc0000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Nebraska",
+    "abbreviation": "NEB",
+    "mascot": "Cornhuskers",
+    "city": "Lincoln",
+    "state": "NE",
+    "primaryColor": "#d00000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Nevada",
+    "abbreviation": "NEV",
+    "mascot": "Wolf Pack",
+    "city": "Reno",
+    "state": "NV",
+    "primaryColor": "#002d62",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "New Mexico",
+    "abbreviation": "UNM",
+    "mascot": "Lobos",
+    "city": "Albuquerque",
+    "state": "NM",
+    "primaryColor": "#BA0C2F",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "New Mexico State",
+    "abbreviation": "NMSU",
+    "mascot": "Aggies",
+    "city": "Las Cruces",
+    "state": "NM",
+    "primaryColor": "#891216",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "North Carolina",
+    "abbreviation": "UNC",
+    "mascot": "Tar Heels",
+    "city": "Chapel Hill",
+    "state": "NC",
+    "primaryColor": "#7bafd4",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Northern Illinois",
+    "abbreviation": "NIU",
+    "mascot": "Huskies",
+    "city": "DeKalb",
+    "state": "IL",
+    "primaryColor": "#F1122C",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "North Texas",
+    "abbreviation": "UNT",
+    "mascot": "Mean Green",
+    "city": "Denton",
+    "state": "TX",
+    "primaryColor": "#00853E",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Northwestern",
+    "abbreviation": "NU",
+    "mascot": "Wildcats",
+    "city": "Evanston",
+    "state": "IL",
+    "primaryColor": "#582c83",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Notre Dame",
+    "abbreviation": "ND",
+    "mascot": "Fighting Irish",
+    "city": "Notre Dame",
+    "state": "IN",
+    "primaryColor": "#0c2340",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Ohio",
+    "abbreviation": "OHIO",
+    "mascot": "Bobcats",
+    "city": "Athens",
+    "state": "OH",
+    "primaryColor": "#295A29",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Ohio State",
+    "abbreviation": "OSU",
+    "mascot": "Buckeyes",
+    "city": "Columbus",
+    "state": "OH",
+    "primaryColor": "#ce1141",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Oklahoma",
+    "abbreviation": "OU",
+    "mascot": "Sooners",
+    "city": "Norman",
+    "state": "OK",
+    "primaryColor": "#a32036",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Oklahoma State",
+    "abbreviation": "OKST",
+    "mascot": "Cowboys",
+    "city": "Stillwater",
+    "state": "OK",
+    "primaryColor": "#FF7300",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Old Dominion",
+    "abbreviation": "ODU",
+    "mascot": "Monarchs",
+    "city": "Norfolk",
+    "state": "VA",
+    "primaryColor": "#00507d",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Ole Miss",
+    "abbreviation": "MISS",
+    "mascot": "Rebels",
+    "city": "Oxford",
+    "state": "MS",
+    "primaryColor": "#13294b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Oregon",
+    "abbreviation": "ORE",
+    "mascot": "Ducks",
+    "city": "Eugene",
+    "state": "OR",
+    "primaryColor": "#007030",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Oregon State",
+    "abbreviation": "ORST",
+    "mascot": "Beavers",
+    "city": "Corvallis",
+    "state": "OR",
+    "primaryColor": "#231f20",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Penn State",
+    "abbreviation": "PSU",
+    "mascot": "Nittany Lions",
+    "city": "University Park",
+    "state": "PA",
+    "primaryColor": "#041E42",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Pittsburgh",
+    "abbreviation": "PITT",
+    "mascot": "Panthers",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "primaryColor": "#003263",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Purdue",
+    "abbreviation": "PUR",
+    "mascot": "Boilermakers",
+    "city": "West Lafayette",
+    "state": "IN",
+    "primaryColor": "#000000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Rice",
+    "abbreviation": "RICE",
+    "mascot": "Owls",
+    "city": "Houston",
+    "state": "TX",
+    "primaryColor": "#d1d5d8",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Rutgers",
+    "abbreviation": "RUTG",
+    "mascot": "Scarlet Knights",
+    "city": "Piscataway",
+    "state": "NJ",
+    "primaryColor": "#d21034",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Sam Houston",
+    "abbreviation": "SHSU",
+    "mascot": "Bearkats",
+    "city": "Huntsville",
+    "state": "TX",
+    "primaryColor": "#fe5000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "San Diego State",
+    "abbreviation": "SDSU",
+    "mascot": "Aztecs",
+    "city": "San Diego",
+    "state": "CA",
+    "primaryColor": "#c41230",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "San Jos\u00e9 State",
+    "abbreviation": "SJSU",
+    "mascot": "Spartans",
+    "city": "San Jose",
+    "state": "CA",
+    "primaryColor": "#005893",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "SMU",
+    "abbreviation": "SMU",
+    "mascot": "Mustangs",
+    "city": "University Park",
+    "state": "TX",
+    "primaryColor": "#354ca1",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "South Alabama",
+    "abbreviation": "USA",
+    "mascot": "Jaguars",
+    "city": "Mobile",
+    "state": "AL",
+    "primaryColor": "#00205B",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "South Carolina",
+    "abbreviation": "SC",
+    "mascot": "Gamecocks",
+    "city": "Columbia",
+    "state": "SC",
+    "primaryColor": "#73000a",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Southern Miss",
+    "abbreviation": "USM",
+    "mascot": "Golden Eagles",
+    "city": "Hattiesburg",
+    "state": "MS",
+    "primaryColor": "#FFAA3C",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "South Florida",
+    "abbreviation": "USF",
+    "mascot": "Bulls",
+    "city": "Tampa",
+    "state": "FL",
+    "primaryColor": "#004A36",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Stanford",
+    "abbreviation": "STAN",
+    "mascot": "Cardinal",
+    "city": "Stanford",
+    "state": "CA",
+    "primaryColor": "#8c1515",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Syracuse",
+    "abbreviation": "SYR",
+    "mascot": "Orange",
+    "city": "Syracuse",
+    "state": "NY",
+    "primaryColor": "#ff6500",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "TCU",
+    "abbreviation": "TCU",
+    "mascot": "Horned Frogs",
+    "city": "Fort Worth",
+    "state": "TX",
+    "primaryColor": "#4d1979",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Temple",
+    "abbreviation": "TEM",
+    "mascot": "Owls",
+    "city": "Philadelphia",
+    "state": "PA",
+    "primaryColor": "#A80532",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Tennessee",
+    "abbreviation": "TENN",
+    "mascot": "Volunteers",
+    "city": "Knoxville",
+    "state": "TN",
+    "primaryColor": "#ff8200",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Texas",
+    "abbreviation": "TEX",
+    "mascot": "Longhorns",
+    "city": "Austin",
+    "state": "TX",
+    "primaryColor": "#c15d26",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Texas A&M",
+    "abbreviation": "TA&M",
+    "mascot": "Aggies",
+    "city": "College Station",
+    "state": "TX",
+    "primaryColor": "#500000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Texas State",
+    "abbreviation": "TXST",
+    "mascot": "Bobcats",
+    "city": "San Marcos",
+    "state": "TX",
+    "primaryColor": "#4e1719",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Texas Tech",
+    "abbreviation": "TTU",
+    "mascot": "Red Raiders",
+    "city": "Lubbock",
+    "state": "TX",
+    "primaryColor": "#CC0000",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Toledo",
+    "abbreviation": "TOL",
+    "mascot": "Rockets",
+    "city": "Toledo",
+    "state": "OH",
+    "primaryColor": "#0a2240",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Troy",
+    "abbreviation": "TROY",
+    "mascot": "Trojans",
+    "city": "Troy",
+    "state": "AL",
+    "primaryColor": "#AE0210",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Tulane",
+    "abbreviation": "TULN",
+    "mascot": "Green Wave",
+    "city": "New Orleans",
+    "state": "LA",
+    "primaryColor": "#006547",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Tulsa",
+    "abbreviation": "TLSA",
+    "mascot": "Golden Hurricane",
+    "city": "Tulsa",
+    "state": "OK",
+    "primaryColor": "#003595",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "UAB",
+    "abbreviation": "UAB",
+    "mascot": "Blazers",
+    "city": "Birmingham",
+    "state": "AL",
+    "primaryColor": "#003b28",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "UCF",
+    "abbreviation": "UCF",
+    "mascot": "Knights",
+    "city": "Orlando",
+    "state": "FL",
+    "primaryColor": "#ba9b37",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "UCLA",
+    "abbreviation": "UCLA",
+    "mascot": "Bruins",
+    "city": "Pasadena",
+    "state": "CA",
+    "primaryColor": "#2774ae",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "UConn",
+    "abbreviation": "CONN",
+    "mascot": "Huskies",
+    "city": "East Hartford",
+    "state": "CT",
+    "primaryColor": "#0c2340",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "UL Monroe",
+    "abbreviation": "ULM",
+    "mascot": "Warhawks",
+    "city": "Monroe",
+    "state": "LA",
+    "primaryColor": "#231F20",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "UNLV",
+    "abbreviation": "UNLV",
+    "mascot": "Rebels",
+    "city": "Las Vegas",
+    "state": "NV",
+    "primaryColor": "#b10202",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "USC",
+    "abbreviation": "USC",
+    "mascot": "Trojans",
+    "city": "Los Angeles",
+    "state": "CA",
+    "primaryColor": "#9e2237",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Utah",
+    "abbreviation": "UTAH",
+    "mascot": "Utes",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "primaryColor": "#ea002a",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Utah State",
+    "abbreviation": "USU",
+    "mascot": "Aggies",
+    "city": "Logan",
+    "state": "UT",
+    "primaryColor": "#00263a",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "UTEP",
+    "abbreviation": "UTEP",
+    "mascot": "Miners",
+    "city": "El Paso",
+    "state": "TX",
+    "primaryColor": "#ff8200",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "UTSA",
+    "abbreviation": "UTSA",
+    "mascot": "Roadrunners",
+    "city": "San Antonio",
+    "state": "TX",
+    "primaryColor": "#002A5C",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Vanderbilt",
+    "abbreviation": "VAN",
+    "mascot": "Commodores",
+    "city": "Nashville",
+    "state": "TN",
+    "primaryColor": "#866d4b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Virginia",
+    "abbreviation": "UVA",
+    "mascot": "Cavaliers",
+    "city": "Charlottesville",
+    "state": "VA",
+    "primaryColor": "#232d4b",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Virginia Tech",
+    "abbreviation": "VT",
+    "mascot": "Hokies",
+    "city": "Blacksburg",
+    "state": "VA",
+    "primaryColor": "#630031",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Wake Forest",
+    "abbreviation": "WAKE",
+    "mascot": "Demon Deacons",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "primaryColor": "#9E7E38",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Washington",
+    "abbreviation": "WASH",
+    "mascot": "Huskies",
+    "city": "Seattle",
+    "state": "WA",
+    "primaryColor": "#33006f",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Washington State",
+    "abbreviation": "WSU",
+    "mascot": "Cougars",
+    "city": "Pullman",
+    "state": "WA",
+    "primaryColor": "#981e32",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Western Kentucky",
+    "abbreviation": "WKU",
+    "mascot": "Hilltoppers",
+    "city": "Bowling Green",
+    "state": "KY",
+    "primaryColor": "#F32026",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Western Michigan",
+    "abbreviation": "WMU",
+    "mascot": "Broncos",
+    "city": "Kalamazoo",
+    "state": "MI",
+    "primaryColor": "#532e1f",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "West Virginia",
+    "abbreviation": "WVU",
+    "mascot": "Mountaineers",
+    "city": "Morgantown",
+    "state": "WV",
+    "primaryColor": "#002855",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Wisconsin",
+    "abbreviation": "WIS",
+    "mascot": "Badgers",
+    "city": "Madison",
+    "state": "WI",
+    "primaryColor": "#c4012f",
+    "secondaryColor": null,
+    "isActive": true
+  },
+  {
+    "name": "Wyoming",
+    "abbreviation": "WYO",
+    "mascot": "Cowboys",
+    "city": "Laramie",
+    "state": "WY",
+    "primaryColor": "#492f24",
+    "secondaryColor": null,
+    "isActive": true
+  }
+]

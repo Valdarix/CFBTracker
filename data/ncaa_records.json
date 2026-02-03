@@ -1,0 +1,46 @@
+[
+  {
+    "category": "Total Offense Records",
+    "statKey": "total_yards_per_game_season",
+    "recordType": "NCAA",
+    "betterHigh": true,
+    "description": "Total Yards per Game (Season)",
+    "holder": "David Klingler",
+    "school": "UH",
+    "value": 474.6,
+    "year": 1990
+  },
+  {
+    "category": "Passing Offense Records",
+    "statKey": "pass_attempts_season",
+    "recordType": "NCAA",
+    "betterHigh": true,
+    "description": "Pass Attempts (Season)",
+    "holder": "B.J. Symons",
+    "school": "TTU",
+    "value": 719,
+    "year": 2003
+  },
+  {
+    "category": "Rushing Offense Records",
+    "statKey": "rush_attempts_season",
+    "recordType": "NCAA",
+    "betterHigh": true,
+    "description": "Rushing Attempts (Season)",
+    "holder": "Kevin Smith",
+    "school": "UCF",
+    "value": 450,
+    "year": 2007
+  },
+  {
+    "category": "Receiving Offense Records",
+    "statKey": "receptions_season",
+    "recordType": "NCAA",
+    "betterHigh": true,
+    "description": "Receptions (Season)",
+    "holder": "Zay Jones",
+    "school": "ECU",
+    "value": 158,
+    "year": 2016
+  }
+]
